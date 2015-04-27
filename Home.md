@@ -4,16 +4,16 @@
 
 （メニューのFile->New->Projectからでも作成可能。）
 
-![Cerate a new Xcode project.](https://raw.githubusercontent.com/jollyjoester/iOSTrial/master/Doc/Images/CreateNewProject.png)
+![Cerate a new Xcode project.](https://raw.githubusercontent.com/kubothink/SwiftTrial/master/doc/images/ProjectCreate1.png)
 
 * 作りたいアプリのテンプレートを選択。今回は最もシンプルな「Single View Application」を選択。
 
 ![Choose a template.]
-(https://raw.githubusercontent.com/jollyjoester/iOSTrial/master/Doc/Images/ChooseATemplate.png)
+(https://raw.githubusercontent.com/kubothink/SwiftTrial/master/doc/images/ProjectCreate2.png)
 
 * アプリの設定
 
-![Choose Options.](https://raw.githubusercontent.com/jollyjoester/iOSTrial/master/Doc/Images/ChooseOption.png)
+![Choose Options.](https://raw.githubusercontent.com/kubothink/SwiftTrial/master/doc/images/ProjectCreate3.png)
 
 | 設定項目 | 設定値 |
 |:-----------|------------:|
@@ -28,13 +28,13 @@
 
 * プロジェクト作成完了
 
-![Project created.](https://raw.githubusercontent.com/jollyjoester/iOSTrial/master/Doc/Images/ProjectCreated.png)
+![Project created.](https://raw.githubusercontent.com/kubothink/SwiftTrial/master/doc/images/Xcode1.png)
 
 # Xcodeの使い方
 
 * Xcodeの画面構成
 
-![about Xcode.](https://raw.githubusercontent.com/jollyjoester/iOSTrial/master/Doc/Images/Xcode.png)
+![about Xcode.](https://raw.githubusercontent.com/kubothink/SwiftTrial/master/doc/images/Xcode2.png)
 
 | エリア名 | 機能 |
 |:-----------|------------:|
@@ -60,9 +60,10 @@
 
 今回は下記の画像を使用。（ブラウザから画像を保存してください。）
 
-![shibao.](https://raw.githubusercontent.com/jollyjoester/iOSTrial/master/Doc/Images/shibao.png)
+![neko.](https://raw.githubusercontent.com/kubothink/SwiftTrial/master/neko.jpg)
+![fukidashi.](https://raw.githubusercontent.com/kubothink/SwiftTrial/master/fukidashi.png)
 
-ナビゲーターエリアにドラッグ＆ドロップでインポート可能。
+猫と吹き出し、それぞれの画像をナビゲーターエリアにドラッグ＆ドロップでインポートする。
 
 ![Import Images to Xcode.](https://raw.githubusercontent.com/jollyjoester/iOSTrial/master/Doc/Images/ImportImageToXcode.png)
 
@@ -167,4 +168,4 @@ Actionの名前を入力する。（ここでは「pushedButton」と入力。�
 
 # 完成！
 
-![Complete.](https://raw.githubusercontent.com/jollyjoester/iOSTrial/master/Doc/Images/Complete.png)
+![Complete.](https://raw.githubusercontent.com/kubothink/SwiftTrial/master/doc/images/Complete.png)
