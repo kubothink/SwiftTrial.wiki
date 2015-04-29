@@ -72,37 +72,42 @@
 
 ![Copy items into destination group's folder.](https://raw.githubusercontent.com/jollyjoester/iOSTrial/master/Doc/Images/ChooseOptionForAddingFile.png)
 
+ナビゲーターエリアのプロジェクト下に画像ファイルが2つ出来ていればOK！
+![Images imported tod the Project](https://raw.githubusercontent.com/kubothink/SwiftTrial/master/doc/images/imageImported.png)
+
 * 画像の配置
 
 Main.storyboardを選択。エディターエリアにストーリーボードが表示される。
 
-![Select Stroyboard.](https://raw.githubusercontent.com/jollyjoester/iOSTrial/master/Doc/Images/SelectStoryboard.png)
+![Select Stroyboard.](https://raw.githubusercontent.com/kubothink/SwiftTrial/master/doc/images/selectStoryboard.png)
 
 ライブラリエリアの一番右のタブ（Media library）を選択すると先ほどインポートした画像があるのでストーリーボードにドラッグ＆ドロップ。
 
-![Add Image to Storyboard.](https://raw.githubusercontent.com/jollyjoester/iOSTrial/master/Doc/Images/AddImageToStoryboard.png)
+![Add Image to Storyboard.](https://raw.githubusercontent.com/kubothink/SwiftTrial/master/doc/images/addImageToStoryboard.png)
 
 * ラベルの配置
 
-ライブラリエリアの右から２番目のタブ（Object library）を選択して検索欄に「label」と入力。
-出てきた「Label」をドラッグ＆ドロップしてストーリーボードにドラッグ＆ドロップ。
+ライブラリエリアの右から２番目のタブ（Object library）を選択して、表示された一覧の中から「Label」をストーリーボードにドラッグ＆ドロップ。
 
-![Add Label to Storyboard.](https://raw.githubusercontent.com/jollyjoester/iOSTrial/master/Doc/Images/AddLabelToStoryboard.png)
+![Add Label to Storyboard.](https://raw.githubusercontent.com/kubothink/SwiftTrial/master/doc/images/addLabelToStoryboard.png)
 
 「Label」を選択した状態で、インスペクターエリアで右から３番目のタブ「Attributes inspecter」を選択し、テキストや文字サイズ、アラインメントなど設定する。
 
-![Edit Label Option.](https://raw.githubusercontent.com/jollyjoester/iOSTrial/master/Doc/Images/EditLabelOption.png)
+![Edit Label Option.](https://raw.githubusercontent.com/kubothink/SwiftTrial/master/doc/images/editLabel.png)
+
 
 * ボタンの配置
 
-ライブラリエリアの右から２番目のタブ（Object library）を選択して検索欄に「button」と入力。
-「Button」をドラッグ＆ドロップしてストーリーボードにドラッグ＆ドロップ。文言を「祝！」に変更。
+ライブラリエリアの右から２番目のタブ（Object library）を選択して、
+「Button」をストーリーボードにドラッグ＆ドロップ。文言を「祝」に変更。
 
-![Add Button to Storyboard.](https://raw.githubusercontent.com/jollyjoester/iOSTrial/master/Doc/Images/AddButtonToStoryboard.png)
+![Add Button to Storyboard.](https://raw.githubusercontent.com/kubothink/SwiftTrial/master/doc/images/addButtonToStoryboard.png)
+
 
 「Button」を選択した状態で、インスペクターエリアで右から３番目のタブ「Attributes inspecter」を選択し、テキストや文字サイズ、テキストカラーなど設定する。
 
-![Edit Button Option.](https://raw.githubusercontent.com/jollyjoester/iOSTrial/master/Doc/Images/EditButtonOption.png)
+![Edit Button Option.](https://raw.githubusercontent.com/kubothink/SwiftTrial/master/doc/images/editButtonOption.png)
+
 
 # 動きの実装
 
@@ -112,57 +117,51 @@ Main.storyboardを選択。エディターエリアにストーリーボード�
 
 * ラベルを非表示にする
 
-Assistant editorを開くと対応するソースコード（ViewController.m）が開く。Labelを選択し、「Control」を押しながら「@interface ViewController ()」と「@end」の間にドラッグ＆ドロップする。
+Assistant editorを開くと対応するソースコード（ViewController.swift）が開く。Labelを選択し、controlキーを押しながら「class ViewController: UIViewController {」と「override func viewDidLoad() {」の間にドラッグ＆ドロップする。
 
-![Insert Label Outlet.](https://raw.githubusercontent.com/jollyjoester/iOSTrial/master/Doc/Images/InsertLabelOutlet.png)
+![Insert Label Outlet.](https://raw.githubusercontent.com/kubothink/SwiftTrial/master/connect1.jpg)
 
-Labelの名前を入力する。（ここでは「label」と入力。）
 
-![Input Label Name.](https://raw.githubusercontent.com/jollyjoester/iOSTrial/master/Doc/Images/InputLabelName.png)
+Labelの名前を入力する。（ここでは「serifu」と入力。）
+
+![Input Label Name.](https://raw.githubusercontent.com/kubothink/SwiftTrial/master/connect2.jpg)
 
 画面が表示されるときに実行されるメソッド「viewDidLoad」に下記の実装する。
 
-```objective-c
-- (void)viewDidLoad
-{
-    [super viewDidLoad];
-    
-    [_label setHidden:YES];
-
+```swift
+override func viewDidLoad() {
+   super.viewDidLoad()
+   // この行を追加
+   self.serifu.hidden = true
 }
 ```
 
 * Buttonを押したらLabelを表示する
 
-Buttonを選択し、「Control」を押しながら「@implementation ViewController」と「@end」の間にドラッグ＆ドロップする。
+Buttonを選択し、controlキーを押しながら「class ViewController: UIViewController {」とファイルの一番最後の閉じ括弧「}」の間にドラッグ＆ドロップする。
 
-![Insert Button Action.](https://raw.githubusercontent.com/jollyjoester/iOSTrial/master/Doc/Images/InsertButtonAction.png)
+![Insert Button Action.](https://raw.githubusercontent.com/kubothink/SwiftTrial/master/buttonConnect.jpg)
 
-Actionの名前を入力する。（ここでは「pushedButton」と入力。）
+Labelと同じくダイアログが表示されるので、connectionに「Action」を選択してAction名を入力する。（ここでは「buttonTapped」と入力。）
 
-![Input Button Action Name.](https://raw.githubusercontent.com/jollyjoester/iOSTrial/master/Doc/Images/InputButtonActionName.png)
 
-ボタンが押されたときに実行されるメソッド「pushedButton」を実装する。
+これで、ボタンが押されたときに実行されるメソッド「buttonTapped」が作成されたので、挙動を実装する。
 
-```objective-c
-- (IBAction)pushedButton:(id)sender {
-    
-    [_label setHidden:NO];
-    
+```swift
+@IBAction func buttonTapped(sender: AnyObject) {
+    self.serifu.hidden = false
 }
 ```
 
-ボタンが繰り返しおされた場合に対応する。
+さらに、ボタンが繰り返し押された場合に、タップ毎に表示→非表示を繰り返すように処理を追加する。
 
-```objective-c
-- (IBAction)pushedButton:(id)sender {
-    
-    if(_label.hidden == YES){      
-        [_label setHidden:NO];  
-    }else{    
-        [_label setHidden:YES];      
-    }
-    
+```swift
+@IBAction func buttonTapped(sender: AnyObject) {
+   if self.serifu.hidden == true {
+       self.serifu.hidden = false
+   } else {
+       self.serifu.hidden = true
+   }
 }
 ```
 
